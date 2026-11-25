@@ -1,0 +1,19 @@
+body{
+  text-align: center; 
+  background-color: #0f0f25;
+  color: wheat;
+  margin: 0px;
+  padding: 0px;
+  box-sizing: content-box;
+  
+}
+#homepage{
+  height: 100vh;
+  background:
+  linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.7)),
+  url(homes.jfif);
+  object-fit: color;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
